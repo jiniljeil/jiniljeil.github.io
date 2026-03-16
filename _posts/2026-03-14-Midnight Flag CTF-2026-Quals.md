@@ -20,6 +20,7 @@ SKRL(SK 쉴더스 + RubiyaLab Expeditions) 연합 팀으로 Midnight Flag CTF에
     
 블랙박스 유형이었던 `BlackBank` 문제에 대해 Write-Up을 작성하였습니다.     
    
+
 <img src="/assets/images/ctf/2026/Midnight-Flag-CTF/blackbank/rank.png" width="700px" />     
         
 ## Writeup
@@ -81,7 +82,8 @@ FROM users
 WHERE username = '<input>' AND password = '<input>';
 ```
    
-참/거짓 조건을 통해 한 글자씩 테이블 명을 추출하였습니다. 
+
+참/거짓 조건을 통해 한 글자씩 테이블 명을 추출하였습니다.    
      
 테이블 목록   
 - `users`
@@ -133,15 +135,16 @@ print(f"[+] Tables: {tables}")
     
 `users` 테이블 덤프 결과 다음과 같이 확인되었습니다.        
      
-<추출된 계정 정보>      
+추출된 계정 정보      
     
-```sql
+```sqlite
 | id | username | password             | emailUser |
 |----|----------|----------------------|-----------|
 | 1  | katarina | Kathax0r_sk1d0s      | katarina  |
 | 2  | Vladizlow| xeAgQ8dJcc0hUVCm2EV9 | admin     |   
-```
-      
+```   
+        
+
 위 계정 정보로 `/bank/login` 계정 인증은 가능했지만, 2FA 인증 코드를 확인하는데 필요한 메일 로그인은 불가능했습니다.    
       
 은행 계정 (로그인 O): `Vladizlow / xeAgQ8dJcc0hUVCm2EV9`     
@@ -152,7 +155,8 @@ print(f"[+] Tables: {tables}")
 서비스의 경우, `X-Powered-By: Express` 응답 헤더를 통해 Node.js 환경임을 알 수 있었습니다.    
    
 환경 정보를 기반으로, @Celcious 팀원 분이 2FA 코드를 예측하는 코드를 작성하여 문제를 해결하였습니다.       
-        
+     
+             
 ### 3. V8 Math.random() PRNG 상태 복원
 
 서버가 Express/Node 기반이며, 2FA 코드가 항상 `0~99999999` 범위의 정수인 점에서 생성 로직을 추정하였습니다.
