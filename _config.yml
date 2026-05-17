@@ -64,7 +64,6 @@ plugins:
  - jekyll-seo-tag
  - jekyll-paginate
  - liquid-md5
- - jekyll/tagging
 
 nav:
   - title: About
