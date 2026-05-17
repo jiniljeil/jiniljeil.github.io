@@ -1,9 +1,9 @@
 ---
 layout: post
 title: Codegate CTF 2026 Quals Write-up
-date: 2026-03-28
-categories: [CTF]
-tags: [Web, Codegate CTF 2026]
+description: CTF Write-up
+tags: Codegate CTF 2026 Quals
+category: ctf
 ---
     
 # Codegate CTF 2026 Quals       
