@@ -1411,6 +1411,7 @@ def add_response_headers(response):
 
 admin일 때만 `#flag` div가 렌더링됩니다.
 
+{% raw %}
 ```html
 <main id="page" class="page">
   ...
@@ -1428,6 +1429,7 @@ admin일 때만 `#flag` div가 렌더링됩니다.
   {% endif %}
 </main>
 ```
+{% endraw %}
 
 ### 2. CSS Injection (DOMPurify Sanitize + `<style>` 추출 (`app.js`))
      
