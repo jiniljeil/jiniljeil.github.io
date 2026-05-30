@@ -1699,6 +1699,7 @@ def build_font(prefix: str, alphabet: str) -> bytes:
 
 ### Exploit Code   
    
+{% raw %}   
 ```python
 #!/usr/bin/env python3
 """
@@ -2216,6 +2217,7 @@ def main():
 if __name__ == "__main__":
     main()
 ```
+{% endraw %}
    
 ### 7. Flag
 
