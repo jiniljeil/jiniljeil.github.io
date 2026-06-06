@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Codegate CTF 2026 Quals Write-up
+title: Codegate CTF 2026 Quals  
 description: CTF Write-up
 tags: Codegate CTF 2026 Quals
 category: ctf
