@@ -14,7 +14,7 @@ category: ctf
 
 ## 대회 후기    
     
-SKRL(SK 쉴더스 + RubiyaLab Expeditions) 연합 팀으로 Midnight Flag CTF에 참여하였고, Professional 최종 1위로 마무리하였습니다.  
+SKRL(SK 쉴더스 + RubiyaLab Expeditions) 연합팀으로 Midnight Flag CTF에 참여하였고, Professional 최종 1위로 마무리하였습니다.  
    
 웹 문제는 총 3문제였고, 3문제 중 1개는 블랙박스 유형으로 출제되었습니다.   
     
