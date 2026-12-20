@@ -14,7 +14,7 @@ title: About
 
 ## CTF
 
-> CTF Team: [RubiyaLab](https://rubiyalab.team/) (2025.04 ~)
+> <p style="color: white">CTF Team: <a href="https://rubiyalab.team/">RubiyaLab</a> (2025.04 ~)</p>
 
 - 2026 DEF CON CTF Final 9위 _(Team: The Seoul Sauna Shogunate)_
 - 2024 화이트햇 콘테스트 용사부문 7위
